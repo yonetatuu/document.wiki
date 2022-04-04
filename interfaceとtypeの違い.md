@@ -1,4 +1,4 @@
-
+オブジェクトの型を定義するときに型アノテーションでやったら大変だし、読みづらいし、面倒くさい。。
 ```
 let apple: { nickName: string; isHuman: boolean; level: number } = {
   nickName: "りんご",
@@ -6,8 +6,6 @@ let apple: { nickName: string; isHuman: boolean; level: number } = {
   level: 0
 };
 ```
-オブジェクトの型を定義するときに型アノテーションでやったら大変だし、読みづらいし、面倒くさい。。
-<br></br>
 
 ## interface
 ```
