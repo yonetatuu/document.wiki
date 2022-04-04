@@ -1,5 +1,5 @@
 * [[home]]
-  * TypeScriptメモ
+  * TypeScript
     * [[interfaceとtypeの違い]]
-  * Reactメモ
+  * React
     * [[useEffectの使い方]]
