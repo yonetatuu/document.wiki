@@ -1,2 +1,2 @@
-* [home]
- * [TypeScriptメモ]
+* [[home]]
+  * [[TypeScriptメモ]]
