@@ -39,3 +39,5 @@ let apple: Member = {
 ```
 型に名前をつけられる方法としてはtypeというやつもあります。
 
+## interfaceとtypeの違い
+TODO 説明追加予定
