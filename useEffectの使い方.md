@@ -1,4 +1,4 @@
-# userEffectの使い方
+# useEffectの使い方
 
 ## Case1
 ```
