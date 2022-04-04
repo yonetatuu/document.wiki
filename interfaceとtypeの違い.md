@@ -1,4 +1,4 @@
-# interfaceとtypeの違い
+
 ```
 let apple: { nickName: string; isHuman: boolean; level: number } = {
   nickName: "りんご",
